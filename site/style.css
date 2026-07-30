@@ -13,6 +13,7 @@
 body {
   font-family: 'Inter', sans-serif;
   background-color: #1e40af; /* Deep royal blue */
+  background-color: #aa1eaf; /* Deep royal blue */
   background-image: 
     linear-gradient(45deg, rgba(255, 255, 255, 0.05) 25%, transparent 25%),
     linear-gradient(-45deg, rgba(255, 255, 255, 0.05) 25%, transparent 25%),
